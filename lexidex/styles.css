@@ -554,6 +554,47 @@ button, input, textarea, select { font: inherit; }
 .callout { padding: 22px; border-left: 4px solid var(--brand-coral); border-radius: 0 var(--radius-surface) var(--radius-surface) 0; background: var(--paper-elevated); }
 .callout p { margin: 0; }
 
+
+.whats-new-section {
+  background:
+    radial-gradient(circle at 12% 18%, var(--coral-soft), transparent 34%),
+    radial-gradient(circle at 88% 80%, var(--cyan-soft), transparent 32%),
+    var(--paper-surface);
+}
+
+.whats-new-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 52px;
+}
+
+.whats-new-grid article {
+  padding: 24px;
+  border: 1px solid var(--paper-border);
+  border-radius: var(--radius-panel);
+  background: color-mix(in srgb, var(--paper-elevated) 92%, transparent);
+  box-shadow: var(--shadow-card);
+}
+
+.whats-new-grid h3 {
+  margin: 0;
+  color: var(--brand-navy);
+  font-family: var(--font-serif);
+  font-size: 22px;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+.whats-new-grid p {
+  margin: 10px 0 0;
+  color: var(--paper-text-tertiary);
+  font-size: 14px;
+  line-height: 1.6;
+  text-wrap: pretty;
+}
+
 @media (max-width: 900px) {
   .menu-toggle {
     width: 42px;
@@ -595,6 +636,7 @@ button, input, textarea, select { font: inherit; }
   .ready-note { right: 12%; }
   .step-grid { grid-template-columns: 1fr; }
   .step-panel:nth-child(2) { transform: none; }
+  .whats-new-grid { grid-template-columns: 1fr 1fr; }
   .split-layout, .privacy-layout, .faq-layout { grid-template-columns: 1fr; }
   .showcase-copy { order: -1; }
   .privacy-layout { gap: 48px; }
@@ -638,6 +680,7 @@ button, input, textarea, select { font: inherit; }
   .section-lede { line-height: 1.65; }
   .step-grid { margin-top: 40px; }
   .price-panel { padding: 26px 22px; }
+  .whats-new-grid,
   .feature-grid, .privacy-grid { grid-template-columns: 1fr; }
   .price-panel ul { display: grid; justify-content: start; text-align: left; }
   .footer-inner nav { flex-wrap: wrap; justify-content: center; }
